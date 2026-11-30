@@ -98,9 +98,11 @@ isCardCommunicationError(uint64_t rv)
         || rv == static_cast<uint64_t>(SCARD_W_RESET_CARD)
         || rv == static_cast<uint64_t>(SCARD_W_UNPOWERED_CARD)
         || rv == static_cast<uint64_t>(SCARD_W_UNRESPONSIVE_CARD)
+        || rv == static_cast<uint64_t>(SCARD_W_UNSUPPORTED_CARD)
         || rv == static_cast<uint64_t>(SCARD_E_NO_SMARTCARD)
         || rv == static_cast<uint64_t>(SCARD_E_NOT_TRANSACTED)
         || rv == static_cast<uint64_t>(SCARD_E_COMM_DATA_LOST)
+        || rv == static_cast<uint64_t>(SCARD_E_INVALID_HANDLE)
         /* SCARD_F_INTERNAL_ERROR, commonly returned on a contactless
          * card tear-off. */
         || rv == 0x80100001;
